@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { motion, useInView, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
+import { MapPin } from "lucide-react";
 import MaskedLineReveal from "@/components/animation/MaskedLineReveal";
 import { useImageReady, useKitMotion } from "@/components/kit/kitMotion";
 import Media, { MotionMedia } from "@/components/kit/Media";
@@ -13,6 +14,7 @@ type Photo = { imageSrc: string; imageAlt?: string };
 
 type ContactColumnWindowProps = {
   title?: string;
+  address?: string;
   submitText?: string;
   successText?: string;
   sendingText?: string;
@@ -36,6 +38,7 @@ const fieldDefs = [
 
 const ContactColumnWindow = ({
   title = "Start a project",
+  address,
   submitText = "Send message",
   successText = "Thanks, we will be in touch soon",
   sendingText = "Sending...",
@@ -71,6 +74,21 @@ const ContactColumnWindow = ({
       <div className="mx-auto grid w-[var(--container)] grid-cols-1 gap-[clamp(2.5rem,5vw,5rem)] lg:grid-cols-2 lg:items-stretch">
         <div className="flex flex-col">
           <MaskedLineReveal tag="h2" text={title} className="text-balance text-[length:var(--text-h2)] leading-[1.1]" />
+          {address && (
+            <motion.div
+              initial={reduce ? false : { opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+              transition={{ duration: kit.base, ease: kit.ease, delay: 0.1 }}
+              className="mt-6 flex items-start gap-3 rounded-[var(--radius-card)] border border-border/80 bg-card/60 p-4"
+            >
+              <MapPin className="mt-0.5 size-5 shrink-0 text-accent" />
+              <div>
+                <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">Our Location</p>
+                <p className="font-medium text-[length:var(--text-body)] text-foreground">{address}</p>
+              </div>
+            </motion.div>
+          )}
           <motion.form
             onSubmit={form.onSubmit}
             initial={reduce ? false : { opacity: 0, y: 16 }}

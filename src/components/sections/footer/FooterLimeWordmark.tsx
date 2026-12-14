@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
+import { MapPin } from "lucide-react";
 import MaskedLineReveal from "@/components/animation/MaskedLineReveal";
 import HydraArrowPill from "@/components/kit/HydraArrowPill";
 import { useKitMotion } from "@/components/kit/kitMotion";
@@ -13,6 +14,7 @@ type FooterColumn = { title: string; links: FooterLink[] };
 
 type FooterLimeWordmarkProps = {
   description?: string;
+  address?: string;
   primaryButton?: { text: string; href?: string };
   columns?: FooterColumn[];
   wordmark?: string;
@@ -38,6 +40,7 @@ const formatTime = (timeZone: string) => {
 
 const FooterLimeWordmark = ({
   description = "Start your project today. Tell us about your site and let's work together to reach your goals.",
+  address,
   primaryButton = { text: "Start a project", href: "#contact" },
   columns = defaultColumns,
   wordmark = "©Studio",
@@ -79,6 +82,12 @@ const FooterLimeWordmark = ({
               <motion.p {...rise(0)} className="text-balance text-[length:var(--text-body-lg)] font-medium leading-[1.2] tracking-[-0.04em]">
                 {description}
               </motion.p>
+            )}
+            {address && (
+              <motion.div {...rise(0.05)} className="flex items-start gap-2 text-[length:var(--text-small)] text-muted-foreground">
+                <MapPin className="mt-0.5 size-4 shrink-0 text-accent" />
+                <span className="font-medium text-foreground">{address}</span>
+              </motion.div>
             )}
             {primaryButton && (
               <motion.div {...rise(0.1)}>
