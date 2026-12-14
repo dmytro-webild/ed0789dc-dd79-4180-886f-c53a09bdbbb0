@@ -103,8 +103,8 @@ export default function HomePage() {
                 "Subfloor preparation included",
                 "Expert fitting for every home"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/texture-wooden-boards_1122-1070.jpg",
-              imageAlt: "Texture of wooden boards",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797253287190-j8uirp99.png",
+              imageAlt: "Solid wood oak flooring in a bright sunroom",
               href: "#contact"
             },
             {
