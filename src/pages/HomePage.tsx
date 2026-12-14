@@ -229,6 +229,7 @@ export default function HomePage() {
         <ContactColumnWindow
           title="Request a Free Quote"
           address="1772 Warrington Road, Abram, Wigan, WN2 5JA"
+          phone="07729188481"
           submitText="Send Inquiry"
           successText="Thank you. We will contact you shortly."
           images={[
