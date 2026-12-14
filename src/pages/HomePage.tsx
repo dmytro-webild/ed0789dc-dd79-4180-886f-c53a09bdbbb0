@@ -45,7 +45,7 @@ export default function HomePage() {
             },
             {
               title: "Staircase Carpet Runner",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797259642176-c3qu6o0o.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797259642176-c3qu6o0o.png?_wi=1",
               imageAlt: "Staircase carpet runner installation",
               href: "#contact"
             },
@@ -63,7 +63,7 @@ export default function HomePage() {
             },
             {
               title: "Plush Bedroom Carpet",
-              imageSrc: "https://img.b2bpic.net/free-photo/realistic-interior-design-with-furniture_23-2151439782.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/realistic-interior-design-with-furniture_23-2151439782.jpg?_wi=1",
               imageAlt: "Realistic interior design with furniture",
               href: "#contact"
             },
@@ -103,7 +103,7 @@ export default function HomePage() {
                 "Precision edge stitching & rods",
                 "Expert non-slip fitting"
               ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797259642176-c3qu6o0o.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797259642176-c3qu6o0o.png?_wi=2",
               imageAlt: "Stair runner carpet installation",
               href: "#contact"
             },
@@ -115,7 +115,7 @@ export default function HomePage() {
                 "Free measuring and estimates",
                 "Underlay fitting included"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/realistic-interior-design-with-furniture_23-2151439782.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/realistic-interior-design-with-furniture_23-2151439782.jpg?_wi=2",
               imageAlt: "Luxury bedroom carpet",
               href: "#contact"
             },
@@ -234,7 +234,7 @@ export default function HomePage() {
           successText="Thank you. We will contact you shortly."
           images={[
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797259642176-c3qu6o0o.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797259642176-c3qu6o0o.png?_wi=3",
               imageAlt: "Stair runner carpet installation"
             },
             {
