@@ -251,7 +251,7 @@ export default function HomePage() {
           labels={{
             name: "Full Name",
             company: "Address or Area",
-            email: "Email Address",
+            phone: "Phone Number",
             message: "Project Details & Room Sizes"
           }}
         />

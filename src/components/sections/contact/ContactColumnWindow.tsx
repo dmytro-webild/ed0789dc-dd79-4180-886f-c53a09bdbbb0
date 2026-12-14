@@ -22,7 +22,7 @@ type ContactColumnWindowProps = {
   errorText?: string;
   images?: Photo[];
   ariaLabel?: string;
-  labels?: { name: string; company: string; email: string; message: string };
+  labels?: { name: string; company: string; phone?: string; email?: string; message: string };
   className?: string;
 };
 
@@ -34,7 +34,7 @@ const defaults: Photo[] = [
 const fieldDefs = [
   { name: "name", type: "text", wide: false },
   { name: "company", type: "text", wide: false },
-  { name: "email", type: "email", wide: true },
+  { name: "phone", type: "tel", wide: true },
 ];
 
 const ContactColumnWindow = ({
@@ -47,7 +47,7 @@ const ContactColumnWindow = ({
   errorText = "Not sent, please try again",
   images = defaults,
   ariaLabel,
-  labels = { name: "Name", company: "Company", email: "Email", message: "Message" },
+  labels = { name: "Name", company: "Company", phone: "Phone Number", message: "Message" },
   className,
 }: ContactColumnWindowProps) => {
   const reduce = useReducedMotion();
@@ -117,7 +117,7 @@ const ContactColumnWindow = ({
             {form.honeypot}
             {fieldDefs.map((field) => (
               <label key={field.name} className={cn("flex min-w-0 flex-col gap-2", field.wide && "sm:col-span-2")}>
-                <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">{labels[field.name as "name" | "company" | "email"]}</p>
+                <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-muted-foreground">{labels[field.name as "name" | "company" | "phone" | "email"]}</p>
                 <input
                   name={field.name}
                   type={field.type}
