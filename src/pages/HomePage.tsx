@@ -96,18 +96,6 @@ export default function HomePage() {
           linkText="Get Free Quote"
           items={[
             {
-              title: "Solid Wood",
-              description: "Classic and durable wood flooring for any space.",
-              facts: [
-                "Solid and engineered planks",
-                "Subfloor preparation included",
-                "Expert fitting for every home"
-              ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797253287190-j8uirp99.png",
-              imageAlt: "Solid wood oak flooring in a bright sunroom",
-              href: "#contact"
-            },
-            {
               title: "Luxury Carpets",
               description: "Soft, comfortable carpeting for a cozy home.",
               facts: [
@@ -215,7 +203,7 @@ export default function HomePage() {
             },
             {
               title: "Do you supply and fit all types of flooring?",
-              description: "Yes, we supply and expertly install high-quality carpets, solid wood, laminate, and luxury vinyl tiles for homes and offices."
+              description: "Yes, we supply and expertly install high-quality carpets, laminate, and luxury vinyl tiles for homes and offices."
             },
             {
               title: "Can your team help move existing furniture?",
