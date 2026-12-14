@@ -39,6 +39,7 @@ export default function Layout() {
       <footer data-webild-section="Footer" id="footer" data-section="footer">
         <FooterLimeWordmark
           description="Ready to transform your floors? Send us an inquiry today and let's get started on your home improvement project."
+          address="1772 Warrington Road, Abram, Wigan, WN2 5JA"
           primaryButton={{
             text: "Send Inquiry",
             href: "#contact"
@@ -91,6 +92,19 @@ export default function Layout() {
                 {
                   text: "Quality Carpets",
                   href: "#services"
+                }
+              ]
+            },
+            {
+              title: "Location",
+              links: [
+                {
+                  text: "1772 Warrington Road",
+                  href: "#contact"
+                },
+                {
+                  text: "Abram, Wigan, WN2 5JA",
+                  href: "#contact"
                 }
               ]
             }
