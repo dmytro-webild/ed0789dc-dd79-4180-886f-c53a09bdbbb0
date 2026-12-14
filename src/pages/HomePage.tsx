@@ -57,7 +57,7 @@ export default function HomePage() {
             },
             {
               title: "Laminate Lounge Floor",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797262145328-i0w2p987.png?_wi=1",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797264963305-bor0kzyx.png?_wi=1",
               imageAlt: "Laminate lounge floor installation",
               href: "#contact"
             },
@@ -139,7 +139,7 @@ export default function HomePage() {
                 "Wide range of realistic wood",
                 "Quick clean fitting service"
               ],
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797262145328-i0w2p987.png?_wi=2",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797264963305-bor0kzyx.png?_wi=2",
               imageAlt: "Laminate flooring installation",
               href: "#contact"
             }
