@@ -45,8 +45,8 @@ export default function HomePage() {
             },
             {
               title: "Staircase Carpet Runner",
-              imageSrc: "https://img.b2bpic.net/free-photo/modern-styled-entryway_23-2150695957.jpg",
-              imageAlt: "Modern styled entryway",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797259642176-c3qu6o0o.png",
+              imageAlt: "Staircase carpet runner installation",
               href: "#contact"
             },
             {
@@ -96,6 +96,18 @@ export default function HomePage() {
           linkText="Get Free Quote"
           items={[
             {
+              title: "Stair Runners",
+              description: "Custom fitted stair runners tailored for your hallway and stairs.",
+              facts: [
+                "Bespoke runner widths & designs",
+                "Precision edge stitching & rods",
+                "Expert non-slip fitting"
+              ],
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797259642176-c3qu6o0o.png",
+              imageAlt: "Stair runner carpet installation",
+              href: "#contact"
+            },
+            {
               title: "Luxury Carpets",
               description: "Soft, comfortable carpeting for a cozy home.",
               facts: [
@@ -103,8 +115,8 @@ export default function HomePage() {
                 "Free measuring and estimates",
                 "Underlay fitting included"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/young-woman-with-boxes-climbing-long-modern-stairs-urban-loft_169016-69550.jpg",
-              imageAlt: "Young woman with boxes climbing long modern stairs urban loft",
+              imageSrc: "https://img.b2bpic.net/free-photo/realistic-interior-design-with-furniture_23-2151439782.jpg",
+              imageAlt: "Luxury bedroom carpet",
               href: "#contact"
             },
             {
@@ -222,8 +234,8 @@ export default function HomePage() {
           successText="Thank you. We will contact you shortly."
           images={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/vertical-shot-concrete-stairs-inside-building-with-turned-lights_181624-6745.jpg",
-              imageAlt: "modern carpet runner on staircase"
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797259642176-c3qu6o0o.png",
+              imageAlt: "Stair runner carpet installation"
             },
             {
               imageSrc: "https://img.b2bpic.net/free-photo/modern-styled-small-entryway_23-2150712937.jpg",
