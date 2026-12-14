@@ -11,12 +11,12 @@ export default function HomePage() {
   return (
     <>
       <LoaderHairlineColumns
-        brand="Wigan Carpets & Flooring"
+        brand="Wigan Carpets Limited"
       />
 
       <div id="hero" data-webild-section="HeroColumnGrid" data-webild-section-id="HeroColumnGrid-1" data-section="hero" data-scene>
         <HeroColumnGrid
-          title="Transform Your Home with Wigan Carpets & Flooring"
+          title="Transform Your Home with Wigan Carpets Limited"
           description="Professional installation and top-quality flooring solutions for homes and businesses. Let's make your floors look their best."
           primaryButton={{
             text: "Get an Estimate",
@@ -80,7 +80,7 @@ export default function HomePage() {
       <div id="about" data-webild-section="AboutIntroStatement" data-webild-section-id="AboutIntroStatement-1" data-section="about">
         <AboutIntroStatement
           label="Our Commitment"
-          title="At Wigan Carpets & Flooring, we deliver premium carpets, luxury vinyl, and hardwood installations tailored to your home with unmatched precision and care."
+          title="At Wigan Carpets Limited, we deliver premium carpets, luxury vinyl, and hardwood installations tailored to your home with unmatched precision and care."
           button={{
             text: "View Our Services",
             href: "#services"
@@ -155,7 +155,7 @@ export default function HomePage() {
             {
               name: "Hannah Bennett",
               role: "Homeowner, Standish",
-              quote: "Wigan Carpets & Flooring did an amazing job on our new living room floor. Quick, clean, and looks fantastic!",
+              quote: "Wigan Carpets Limited did an amazing job on our new living room floor. Quick, clean, and looks fantastic!",
               imageSrc: "https://img.b2bpic.net/free-photo/young-redhead-woman-talking-smartphone-drinking-coffee-new-home_839833-22819.jpg",
               imageAlt: "Young redhead woman talking on the smartphone drinking coffee at new home"
             },

@@ -7,7 +7,7 @@ export default function Layout() {
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="default" data-pattern="none">
       <header data-webild-section="Header">
         <NavbarBoxLinks
-          brand="Wigan Carpets & Flooring"
+          brand="Wigan Carpets Limited"
           navItems={[
             {
               name: "Services",
@@ -109,10 +109,10 @@ export default function Layout() {
               ]
             }
           ]}
-          wordmark="WIGAN CARPETS"
+          wordmark="WIGAN CARPETS LIMITED"
           city="Wigan"
           timeZone="Europe/London"
-          copyright="©2026 Wigan Carpets and Flooring. All rights reserved."
+          copyright="©2026 Wigan Carpets Limited. All rights reserved."
         />
       </footer>
     </div>
