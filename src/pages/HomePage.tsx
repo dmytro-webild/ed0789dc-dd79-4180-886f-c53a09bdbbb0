@@ -63,8 +63,8 @@ export default function HomePage() {
             },
             {
               title: "Plush Bedroom Carpet",
-              imageSrc: "https://img.b2bpic.net/free-photo/realistic-interior-design-with-furniture_23-2151439782.jpg?_wi=1",
-              imageAlt: "Realistic interior design with furniture",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797265075461-v3ui8nba.png?_wi=1",
+              imageAlt: "Plush luxury bedroom carpet installation",
               href: "#contact"
             },
             {
@@ -115,8 +115,8 @@ export default function HomePage() {
                 "Free measuring and estimates",
                 "Underlay fitting included"
               ],
-              imageSrc: "https://img.b2bpic.net/free-photo/realistic-interior-design-with-furniture_23-2151439782.jpg?_wi=2",
-              imageAlt: "Luxury bedroom carpet",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3MkzgsmUMZB7rX80ptUkKv9jjbS/uploaded-1797265075461-v3ui8nba.png?_wi=2",
+              imageAlt: "Luxury carpet installation",
               href: "#contact"
             },
             {
