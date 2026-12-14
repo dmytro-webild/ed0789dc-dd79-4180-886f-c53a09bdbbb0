@@ -228,7 +228,7 @@ export default function HomePage() {
       <div id="contact" data-webild-section="ContactColumnWindow" data-webild-section-id="ContactColumnWindow-1" data-section="contact">
         <ContactColumnWindow
           title="Request a Free Quote"
-          address="1772 Warrington Road, Abram, Wigan, WN2 5JA"
+          address="70-72 Warrington Road, Abram, Wigan, WN2 5JA"
           phone="07729188481"
           submitText="Send Inquiry"
           successText="Thank you. We will contact you shortly."
